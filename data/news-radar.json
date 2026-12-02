@@ -1,6 +1,20 @@
 {
-  "last_updated": "2026-12-01 02:43 UTC",
+  "last_updated": "2026-12-02 11:00 UTC",
   "r_and_d": [
+    {
+      "headline": "First African Union \u2013 European Union Mediterranean Innovation Fair (AU-EU-Med Innovation Fair) on Food and Nutrition Security and Sustainable Agriculture",
+      "source": "EU Research & Innovation",
+      "link": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/first-african-union-european-union-mediterranean-innovation-fair-au-eu-med-innovation-fair-food-and-2026-12-02_en",
+      "published_at": "2026-12-01T23:00:00Z",
+      "display_date": "01 December 2026"
+    },
+    {
+      "headline": "First EU Fusion Strategy seeks to deliver a Moonshot ambition: Europe to be the first to commercialise fusion energy",
+      "source": "EU Research & Innovation",
+      "link": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/first-eu-fusion-strategy-seeks-deliver-moonshot-ambition-europe-be-first-commercialise-fusion-energy-2026-12-02_en",
+      "published_at": "2026-12-01T23:00:00Z",
+      "display_date": "01 December 2026"
+    },
     {
       "headline": "Energy Innovation Driving research and development to shape the future of energy systems and technologies.",
       "source": "Hydrogen Program",
@@ -16,41 +30,34 @@
       "display_date": "30 November 2026"
     },
     {
-      "headline": "The Urban Transitions Mission opens its third City2City call for cities worldwide",
-      "source": "EU Research & Innovation",
-      "link": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/urban-transitions-mission-opens-its-third-city2city-call-cities-worldwide-2026-11-30_en",
-      "published_at": "2026-11-29T23:00:00Z",
-      "display_date": "29 November 2026"
-    },
-    {
       "headline": "Fundamental Research",
       "source": "CORDIS Energy",
       "link": "https://cordis.europa.eu/domain-of-application/fundamental-research",
-      "published_at": "2026-11-27T00:00:00Z",
-      "display_date": "27 November 2026"
-    },
-    {
-      "headline": "scientific research efforts to improve the efficiency of the renewable energy",
-      "source": "CORDIS Energy",
-      "link": "https://research-and-innovation.ec.europa.eu/research-area/energy_en",
       "published_at": "2026-11-27T00:00:00Z",
       "display_date": "27 November 2026"
     }
   ],
   "policy": [
     {
-      "headline": "Mark your calendars: European Sustainable Energy Week 23-25 June 2027",
-      "source": "DG Energy",
-      "link": "https://energy.ec.europa.eu/news/mark-your-calendars-european-sustainable-energy-week-23-25-june-2027-2026-11-26_en",
-      "published_at": "2026-11-25T23:00:00Z",
-      "display_date": "25 November 2026"
+      "headline": "Energy supplier pays \u00a31.2 million for charging unfair prices to new business customers",
+      "source": "Ofgem",
+      "link": "https://www.ofgem.gov.uk/press-release/energy-supplier-pays-ps12-million-charging-unfair-prices-new-business-customers",
+      "published_at": "2026-12-02T12:00:00Z",
+      "display_date": "02 December 2026"
     },
     {
-      "headline": "Commissioner J\u00f8rgensen in Ireland to advance work on energy and housing affordability",
+      "headline": "EIB provides EnBW with up to \u20ac1 billion in financing for SuedLink power line section",
       "source": "DG Energy",
-      "link": "https://energy.ec.europa.eu/news/commissioner-jorgensen-ireland-advance-work-energy-and-housing-affordability-2026-11-24_en",
-      "published_at": "2026-11-23T23:00:00Z",
-      "display_date": "23 November 2026"
+      "link": "https://www.eib.org/en/press/all/2026-447-eib-provides-enbw-with-up-to-eur1-billion-in-financing-for-suedlink-power-line-section",
+      "published_at": "2026-11-30T23:00:00Z",
+      "display_date": "30 November 2026"
+    },
+    {
+      "headline": "EIB and UniCredit pledge up to \u20ac1.6bn in investments to support wind energy in Europe, starting with Fincantieri for projects in the offshore wind sector",
+      "source": "DG Energy",
+      "link": "https://www.eib.org/en/press/all/2026-446-eib-and-unicredit-pledge-up-to-eur1-6bn-in-investments-to-support-wind-energy-in-europe-starting-with-fincantieri-for-projects-in-the-offshore-wind-sector",
+      "published_at": "2026-11-26T23:00:00Z",
+      "display_date": "26 November 2026"
     },
     {
       "headline": "Codes GC0192 Code Administrator Consultation 3 November 2026 to 3 December 2026 12am to 11:59pm This modification proposes to align the unique identifier range in the Grid Code definition of Load Block with the Electricity Supply\u2026 Consultations",
@@ -65,13 +72,6 @@
       "link": "https://www.neso.energy/calendar/grid-code-development-forum-gcdf-2-december-2026",
       "published_at": "2026-11-03T00:00:00Z",
       "display_date": "03 November 2026"
-    },
-    {
-      "headline": "Energy reforms to cut bills and put power back in people's hands",
-      "source": "DESNZ",
-      "link": "https://www.gov.uk/government/news/energy-reforms-to-cut-bills-and-put-power-back-in-peoples-hands",
-      "published_at": null,
-      "display_date": null
     }
   ]
 }
