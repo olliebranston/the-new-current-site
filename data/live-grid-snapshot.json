@@ -1,67 +1,60 @@
 {
-  "last_updated": "2026-11-30 15:43 UTC",
+  "last_updated": "2026-12-03 01:05 UTC",
   "power_price": {
-    "value": 219.44,
+    "value": 201.37,
     "unit": "GBP/MWh",
-    "display": "219 GBP/MWh"
+    "display": "201 GBP/MWh"
   },
   "carbon_intensity": {
-    "value": 135,
+    "value": 237,
     "unit": "gCO2/kWh",
-    "display": "135 gCO2/kWh (actual)"
+    "display": "237 gCO2/kWh (actual)"
   },
   "demand": {
-    "value": 42090,
+    "value": 31101,
     "unit": "MW",
-    "display": "42,090 MW"
+    "display": "31,101 MW"
   },
   "generation": {
-    "value": 45623,
+    "value": 37027,
     "unit": "MW",
-    "display": "45,623 MW"
+    "display": "37,027 MW"
   },
   "generation_mix": {
-    "low_carbon_percentage": 67,
+    "low_carbon_percentage": 39,
     "segments": [
       {
         "key": "biomass",
         "label": "Biomass",
-        "percentage": 6.4,
+        "percentage": 8.0,
         "color": "#8b5cf6",
         "is_low_carbon": true
       },
       {
         "key": "imports",
         "label": "Imports",
-        "percentage": 1.1,
+        "percentage": 4.0,
         "color": "#ec4899",
         "is_low_carbon": false
       },
       {
         "key": "gas",
         "label": "Gas",
-        "percentage": 31.8,
+        "percentage": 56.8,
         "color": "#f97316",
         "is_low_carbon": false
       },
       {
         "key": "nuclear",
         "label": "Nuclear",
-        "percentage": 9.4,
+        "percentage": 12.1,
         "color": "#16a34a",
-        "is_low_carbon": true
-      },
-      {
-        "key": "solar",
-        "label": "Solar",
-        "percentage": 0.8,
-        "color": "#f5b700",
         "is_low_carbon": true
       },
       {
         "key": "wind",
         "label": "Wind",
-        "percentage": 50.5,
+        "percentage": 19.1,
         "color": "#2457ff",
         "is_low_carbon": true
       }
