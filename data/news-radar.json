@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-02 11:00 UTC",
+  "last_updated": "2026-12-03 15:09 UTC",
   "r_and_d": [
     {
-      "headline": "First African Union \u2013 European Union Mediterranean Innovation Fair (AU-EU-Med Innovation Fair) on Food and Nutrition Security and Sustainable Agriculture",
+      "headline": "Commission adopts first action plan to support women in research, innovation and startups",
       "source": "EU Research & Innovation",
-      "link": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/first-african-union-european-union-mediterranean-innovation-fair-au-eu-med-innovation-fair-food-and-2026-12-02_en",
+      "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2657",
       "published_at": "2026-12-01T23:00:00Z",
       "display_date": "01 December 2026"
     },
     {
-      "headline": "First EU Fusion Strategy seeks to deliver a Moonshot ambition: Europe to be the first to commercialise fusion energy",
+      "headline": "Europe moves to make the Single Market for research and innovation a reality",
       "source": "EU Research & Innovation",
-      "link": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/first-eu-fusion-strategy-seeks-deliver-moonshot-ambition-europe-be-first-commercialise-fusion-energy-2026-12-02_en",
+      "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2648",
       "published_at": "2026-12-01T23:00:00Z",
       "display_date": "01 December 2026"
     },
@@ -39,37 +39,37 @@
   ],
   "policy": [
     {
-      "headline": "Energy supplier pays \u00a31.2 million for charging unfair prices to new business customers",
+      "headline": "DBA OFTO Project Limited: approval of market rate revenue adjustment methodology statement",
       "source": "Ofgem",
-      "link": "https://www.ofgem.gov.uk/press-release/energy-supplier-pays-ps12-million-charging-unfair-prices-new-business-customers",
-      "published_at": "2026-12-02T12:00:00Z",
-      "display_date": "02 December 2026"
+      "link": "https://www.ofgem.gov.uk/decision/dba-ofto-project-limited-approval-market-rate-revenue-adjustment-methodology-statement",
+      "published_at": "2026-12-03T12:00:00Z",
+      "display_date": "03 December 2026"
     },
     {
-      "headline": "EIB provides EnBW with up to \u20ac1 billion in financing for SuedLink power line section",
-      "source": "DG Energy",
-      "link": "https://www.eib.org/en/press/all/2026-447-eib-provides-enbw-with-up-to-eur1-billion-in-financing-for-suedlink-power-line-section",
-      "published_at": "2026-11-30T23:00:00Z",
-      "display_date": "30 November 2026"
+      "headline": "Energy Consumer Satisfaction Survey: July to August 2026",
+      "source": "Ofgem",
+      "link": "https://www.ofgem.gov.uk/research/energy-consumer-satisfaction-survey-july-august-2026",
+      "published_at": "2026-12-03T12:00:00Z",
+      "display_date": "03 December 2026"
     },
     {
-      "headline": "EIB and UniCredit pledge up to \u20ac1.6bn in investments to support wind energy in Europe, starting with Fincantieri for projects in the offshore wind sector",
+      "headline": "Commission welcomes political agreement to upgrade and modernise Europe's energy infrastructure",
       "source": "DG Energy",
-      "link": "https://www.eib.org/en/press/all/2026-446-eib-and-unicredit-pledge-up-to-eur1-6bn-in-investments-to-support-wind-energy-in-europe-starting-with-fincantieri-for-projects-in-the-offshore-wind-sector",
-      "published_at": "2026-11-26T23:00:00Z",
-      "display_date": "26 November 2026"
+      "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2614",
+      "published_at": "2026-12-01T23:00:00Z",
+      "display_date": "01 December 2026"
+    },
+    {
+      "headline": "Commission sets out EU path to develop fusion energy",
+      "source": "DG Energy",
+      "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2599",
+      "published_at": "2026-12-01T23:00:00Z",
+      "display_date": "01 December 2026"
     },
     {
       "headline": "Codes GC0192 Code Administrator Consultation 3 November 2026 to 3 December 2026 12am to 11:59pm This modification proposes to align the unique identifier range in the Grid Code definition of Load Block with the Electricity Supply\u2026 Consultations",
       "source": "NESO",
       "link": "https://www.neso.energy/calendar/gc0192-code-administrator-consultation",
-      "published_at": "2026-11-03T00:00:00Z",
-      "display_date": "03 November 2026"
-    },
-    {
-      "headline": "Codes Grid Code Development Forum (GCDF) - 2\u2026 2 December 2026 9am to 11am The Grid Code Development Forum (GCDF) facilitates technical discussion of grid code-related issues between us and interested industry\u2026 Meetings",
-      "source": "NESO",
-      "link": "https://www.neso.energy/calendar/grid-code-development-forum-gcdf-2-december-2026",
       "published_at": "2026-11-03T00:00:00Z",
       "display_date": "03 November 2026"
     }
