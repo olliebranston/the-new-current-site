@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-03 15:09 UTC",
+  "last_updated": "2026-12-04 13:27 UTC",
   "r_and_d": [
+    {
+      "headline": "Choose Europe for Science funding rises to \u20ac1.85 billion as global demand for Europe grows",
+      "source": "EU Research & Innovation",
+      "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2675",
+      "published_at": "2026-12-02T23:00:00Z",
+      "display_date": "02 December 2026"
+    },
     {
       "headline": "Commission adopts first action plan to support women in research, innovation and startups",
       "source": "EU Research & Innovation",
       "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2657",
-      "published_at": "2026-12-01T23:00:00Z",
-      "display_date": "01 December 2026"
-    },
-    {
-      "headline": "Europe moves to make the Single Market for research and innovation a reality",
-      "source": "EU Research & Innovation",
-      "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2648",
       "published_at": "2026-12-01T23:00:00Z",
       "display_date": "01 December 2026"
     },
@@ -39,17 +39,31 @@
   ],
   "policy": [
     {
-      "headline": "DBA OFTO Project Limited: approval of market rate revenue adjustment methodology statement",
+      "headline": "Directions for Adjustment of Performance on Quality of Supply Targets for 2025 to 2026",
       "source": "Ofgem",
-      "link": "https://www.ofgem.gov.uk/decision/dba-ofto-project-limited-approval-market-rate-revenue-adjustment-methodology-statement",
-      "published_at": "2026-12-03T12:00:00Z",
+      "link": "https://www.ofgem.gov.uk/decision/directions-adjustment-performance-quality-supply-targets-2025-2026",
+      "published_at": "2026-12-04T12:00:00Z",
+      "display_date": "04 December 2026"
+    },
+    {
+      "headline": "Supplier Performance Report: January to June 2026",
+      "source": "Ofgem",
+      "link": "https://www.ofgem.gov.uk/transparency-document/supplier-performance-report-january-june-2026",
+      "published_at": "2026-12-04T12:00:00Z",
+      "display_date": "04 December 2026"
+    },
+    {
+      "headline": "Codes GC0188 Code Administrator Consultation 3 December 2026 to 11 January 2027 12am to 11:59pm Due to the upcoming introduction of the Centralised Strategic Network Plan (CSNP), several terms in the Grid Code need to be removed as\u2026 Consultations",
+      "source": "NESO",
+      "link": "https://www.neso.energy/calendar/gc0188-code-administrator-consultation",
+      "published_at": "2026-12-03T00:00:00Z",
       "display_date": "03 December 2026"
     },
     {
-      "headline": "Energy Consumer Satisfaction Survey: July to August 2026",
-      "source": "Ofgem",
-      "link": "https://www.ofgem.gov.uk/research/energy-consumer-satisfaction-survey-july-august-2026",
-      "published_at": "2026-12-03T12:00:00Z",
+      "headline": "Codes 2026 Grid Code Review Panel Election Results 4 December 2026 12am to 11:59pm This election process for Grid Code Panel Members and Alternates for the period 01 January 2027 - 31 December 2028 closed on 26\u2026 Publications",
+      "source": "NESO",
+      "link": "https://www.neso.energy/calendar/2026-grid-code-review-panel-election-results",
+      "published_at": "2026-12-03T00:00:00Z",
       "display_date": "03 December 2026"
     },
     {
@@ -58,20 +72,6 @@
       "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2614",
       "published_at": "2026-12-01T23:00:00Z",
       "display_date": "01 December 2026"
-    },
-    {
-      "headline": "Commission sets out EU path to develop fusion energy",
-      "source": "DG Energy",
-      "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2599",
-      "published_at": "2026-12-01T23:00:00Z",
-      "display_date": "01 December 2026"
-    },
-    {
-      "headline": "Codes GC0192 Code Administrator Consultation 3 November 2026 to 3 December 2026 12am to 11:59pm This modification proposes to align the unique identifier range in the Grid Code definition of Load Block with the Electricity Supply\u2026 Consultations",
-      "source": "NESO",
-      "link": "https://www.neso.energy/calendar/gc0192-code-administrator-consultation",
-      "published_at": "2026-11-03T00:00:00Z",
-      "display_date": "03 November 2026"
     }
   ]
 }
