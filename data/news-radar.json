@@ -1,6 +1,20 @@
 {
-  "last_updated": "2026-12-04 13:27 UTC",
+  "last_updated": "2026-12-05 08:06 UTC",
   "r_and_d": [
+    {
+      "headline": "Fundamental Research",
+      "source": "CORDIS Energy",
+      "link": "https://cordis.europa.eu/domain-of-application/fundamental-research",
+      "published_at": "2026-12-04T00:00:00Z",
+      "display_date": "04 December 2026"
+    },
+    {
+      "headline": "scientific research efforts to improve the efficiency of the renewable energy",
+      "source": "CORDIS Energy",
+      "link": "https://research-and-innovation.ec.europa.eu/research-area/energy_en",
+      "published_at": "2026-12-04T00:00:00Z",
+      "display_date": "04 December 2026"
+    },
     {
       "headline": "Choose Europe for Science funding rises to \u20ac1.85 billion as global demand for Europe grows",
       "source": "EU Research & Innovation",
@@ -21,37 +35,9 @@
       "link": "https://www.energy.gov/topics/energy-innovation",
       "published_at": "2026-11-30T00:00:00Z",
       "display_date": "30 November 2026"
-    },
-    {
-      "headline": "Nuclear Energy Advancing nuclear technologies to support energy, security, and innovation goals.",
-      "source": "Hydrogen Program",
-      "link": "https://www.energy.gov/topics/nuclear-energy",
-      "published_at": "2026-11-30T00:00:00Z",
-      "display_date": "30 November 2026"
-    },
-    {
-      "headline": "Fundamental Research",
-      "source": "CORDIS Energy",
-      "link": "https://cordis.europa.eu/domain-of-application/fundamental-research",
-      "published_at": "2026-11-27T00:00:00Z",
-      "display_date": "27 November 2026"
     }
   ],
   "policy": [
-    {
-      "headline": "Directions for Adjustment of Performance on Quality of Supply Targets for 2025 to 2026",
-      "source": "Ofgem",
-      "link": "https://www.ofgem.gov.uk/decision/directions-adjustment-performance-quality-supply-targets-2025-2026",
-      "published_at": "2026-12-04T12:00:00Z",
-      "display_date": "04 December 2026"
-    },
-    {
-      "headline": "Supplier Performance Report: January to June 2026",
-      "source": "Ofgem",
-      "link": "https://www.ofgem.gov.uk/transparency-document/supplier-performance-report-january-june-2026",
-      "published_at": "2026-12-04T12:00:00Z",
-      "display_date": "04 December 2026"
-    },
     {
       "headline": "Codes GC0188 Code Administrator Consultation 3 December 2026 to 11 January 2027 12am to 11:59pm Due to the upcoming introduction of the Centralised Strategic Network Plan (CSNP), several terms in the Grid Code need to be removed as\u2026 Consultations",
       "source": "NESO",
@@ -60,9 +46,9 @@
       "display_date": "03 December 2026"
     },
     {
-      "headline": "Codes 2026 Grid Code Review Panel Election Results 4 December 2026 12am to 11:59pm This election process for Grid Code Panel Members and Alternates for the period 01 January 2027 - 31 December 2028 closed on 26\u2026 Publications",
+      "headline": "Codes Grid Code - Panel Papers Published to\u2026 9 December 2026 12am to 11:59pm The Grid Code Review Panel (GCRP) meets every month, its function is to evaluate and administer amendments to the code, review any\u2026 Publications",
       "source": "NESO",
-      "link": "https://www.neso.energy/calendar/2026-grid-code-review-panel-election-results",
+      "link": "https://www.neso.energy/calendar/grid-code-panel-papers-published-industry-09-december-2026",
       "published_at": "2026-12-03T00:00:00Z",
       "display_date": "03 December 2026"
     },
@@ -72,6 +58,20 @@
       "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2614",
       "published_at": "2026-12-01T23:00:00Z",
       "display_date": "01 December 2026"
+    },
+    {
+      "headline": "Commission sets out EU path to develop fusion energy",
+      "source": "DG Energy",
+      "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2599",
+      "published_at": "2026-12-01T23:00:00Z",
+      "display_date": "01 December 2026"
+    },
+    {
+      "headline": "Energy reforms to cut bills and put power back in people's hands",
+      "source": "DESNZ",
+      "link": "https://www.gov.uk/government/news/energy-reforms-to-cut-bills-and-put-power-back-in-peoples-hands",
+      "published_at": null,
+      "display_date": null
     }
   ]
 }
