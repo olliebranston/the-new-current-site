@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-08 02:22 UTC",
+  "last_updated": "2026-12-08 23:38 UTC",
   "r_and_d": [
+    {
+      "headline": "India and the EU compare hydrogen valley approaches to move green hydrogen from ambition to deployment",
+      "source": "EU Research & Innovation",
+      "link": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/india-and-eu-compare-hydrogen-valley-approaches-move-green-hydrogen-ambition-deployment-2026-12-08_en",
+      "published_at": "2026-12-07T23:00:00Z",
+      "display_date": "07 December 2026"
+    },
     {
       "headline": "Energy Innovation Driving research and development to shape the future of energy systems and technologies.",
       "source": "Hydrogen Program",
@@ -28,16 +35,23 @@
       "link": "https://research-and-innovation.ec.europa.eu/research-area/energy_en",
       "published_at": "2026-12-07T00:00:00Z",
       "display_date": "07 December 2026"
-    },
-    {
-      "headline": "International Conference on Research Infrastructures 2026: Bridging science, society and diplomacy",
-      "source": "EU Research & Innovation",
-      "link": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/international-conference-research-infrastructures-2026-bridging-science-society-and-diplomacy-2026-12-07_en",
-      "published_at": "2026-12-06T23:00:00Z",
-      "display_date": "06 December 2026"
     }
   ],
   "policy": [
+    {
+      "headline": "Outcome of proposed revision to the Shrinkage and Leakage Model (SLM) in respect of Own Use Gas (OUG)",
+      "source": "Ofgem",
+      "link": "https://www.ofgem.gov.uk/decision/outcome-proposed-revision-shrinkage-and-leakage-model-slm-respect-own-use-gas-oug-0",
+      "published_at": "2026-12-08T12:00:00Z",
+      "display_date": "08 December 2026"
+    },
+    {
+      "headline": "Recommendation for the designation of the Retail Energy Code",
+      "source": "Ofgem",
+      "link": "https://www.ofgem.gov.uk/decision/recommendation-designation-retail-energy-code",
+      "published_at": "2026-12-08T12:00:00Z",
+      "display_date": "08 December 2026"
+    },
     {
       "headline": "Codes GC0188 Code Administrator Consultation 3 December 2026 to 11 January 2027 12am to 11:59pm Due to the upcoming introduction of the Centralised Strategic Network Plan (CSNP), several terms in the Grid Code need to be removed as\u2026 Consultations",
       "source": "NESO",
@@ -58,20 +72,6 @@
       "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2614",
       "published_at": "2026-12-01T23:00:00Z",
       "display_date": "01 December 2026"
-    },
-    {
-      "headline": "Commission sets out EU path to develop fusion energy",
-      "source": "DG Energy",
-      "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2599",
-      "published_at": "2026-12-01T23:00:00Z",
-      "display_date": "01 December 2026"
-    },
-    {
-      "headline": "Energy reforms to cut bills and put power back in people's hands",
-      "source": "DESNZ",
-      "link": "https://www.gov.uk/government/news/energy-reforms-to-cut-bills-and-put-power-back-in-peoples-hands",
-      "published_at": null,
-      "display_date": null
     }
   ]
 }
