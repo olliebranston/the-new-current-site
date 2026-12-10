@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09 11:44 UTC",
+  "last_updated": "2026-12-10 03:22 UTC",
   "r_and_d": [
     {
       "headline": "WIRE 2026 concludes in Limerick with a call to bring innovation opportunities to every European region",
@@ -39,6 +39,13 @@
   ],
   "policy": [
     {
+      "headline": "Commission publishes opinions on EU countries electricity risk-preparedness plans",
+      "source": "DG Energy",
+      "link": "https://energy.ec.europa.eu/news/commission-publishes-opinions-eu-countries-electricity-risk-preparedness-plans-2026-12-09_en",
+      "published_at": "2026-12-08T23:00:00Z",
+      "display_date": "08 December 2026"
+    },
+    {
       "headline": "Codes GC0188 Code Administrator Consultation 3 December 2026 to 11 January 2027 12am to 11:59pm Due to the upcoming introduction of the Centralised Strategic Network Plan (CSNP), several terms in the Grid Code need to be removed as\u2026 Consultations",
       "source": "NESO",
       "link": "https://www.neso.energy/calendar/gc0188-code-administrator-consultation",
@@ -56,13 +63,6 @@
       "headline": "Commission welcomes political agreement to upgrade and modernise Europe's energy infrastructure",
       "source": "DG Energy",
       "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2614",
-      "published_at": "2026-12-01T23:00:00Z",
-      "display_date": "01 December 2026"
-    },
-    {
-      "headline": "Commission sets out EU path to develop fusion energy",
-      "source": "DG Energy",
-      "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2599",
       "published_at": "2026-12-01T23:00:00Z",
       "display_date": "01 December 2026"
     },
