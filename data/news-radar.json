@@ -1,6 +1,27 @@
 {
-  "last_updated": "2026-12-15 10:10 UTC",
+  "last_updated": "2026-12-16 06:00 UTC",
   "r_and_d": [
+    {
+      "headline": "Energy Innovation Driving research and development to shape the future of energy systems and technologies.",
+      "source": "Hydrogen Program",
+      "link": "https://www.energy.gov/topics/energy-innovation",
+      "published_at": "2026-12-15T00:00:00Z",
+      "display_date": "15 December 2026"
+    },
+    {
+      "headline": "Nuclear Energy Advancing nuclear technologies to support energy, security, and innovation goals.",
+      "source": "Hydrogen Program",
+      "link": "https://www.energy.gov/topics/nuclear-energy",
+      "published_at": "2026-12-15T00:00:00Z",
+      "display_date": "15 December 2026"
+    },
+    {
+      "headline": "New scheme for Korean researchers to join European Research Council teams",
+      "source": "EU Research & Innovation",
+      "link": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/new-scheme-korean-researchers-join-european-research-council-teams-2026-12-15_en",
+      "published_at": "2026-12-14T23:00:00Z",
+      "display_date": "14 December 2026"
+    },
     {
       "headline": "A new collaboration putting equity at the heart of Open Science",
       "source": "EU Research & Innovation",
@@ -14,36 +35,15 @@
       "link": "https://cordis.europa.eu/domain-of-application/fundamental-research",
       "published_at": "2026-12-14T00:00:00Z",
       "display_date": "14 December 2026"
-    },
-    {
-      "headline": "scientific research efforts to improve the efficiency of the renewable energy",
-      "source": "CORDIS Energy",
-      "link": "https://research-and-innovation.ec.europa.eu/research-area/energy_en",
-      "published_at": "2026-12-14T00:00:00Z",
-      "display_date": "14 December 2026"
-    },
-    {
-      "headline": "EU Cities Mission and EIC: EUR 50 million to accelerate urban decarbonisation",
-      "source": "EU Research & Innovation",
-      "link": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/eu-cities-mission-and-eic-eur-50-million-accelerate-urban-decarbonisation-2026-12-14_en",
-      "published_at": "2026-12-13T23:00:00Z",
-      "display_date": "13 December 2026"
-    },
-    {
-      "headline": "Reminder to Apply: DOE SBIR/STTR Phase I Pitch",
-      "source": "DOE Hydrogen & Fuel Cells",
-      "link": "https://www.energy.gov/cmei/fuels/articles/reminder-apply-doe-sbirsttr-phase-i-pitch",
-      "published_at": "2026-12-11T17:29:04Z",
-      "display_date": "11 December 2026"
     }
   ],
   "policy": [
     {
-      "headline": "Debt relief scheme: proposed scheme design",
-      "source": "Ofgem",
-      "link": "https://www.ofgem.gov.uk/consultation/debt-relief-scheme-proposed-scheme-design",
-      "published_at": "2026-12-15T12:00:00Z",
-      "display_date": "15 December 2026"
+      "headline": "Gas Coordination Group confirms preparedness for winter",
+      "source": "DG Energy",
+      "link": "https://energy.ec.europa.eu/news/gas-coordination-group-confirms-preparedness-winter-2026-12-15_en",
+      "published_at": "2026-12-14T23:00:00Z",
+      "display_date": "14 December 2026"
     },
     {
       "headline": "European Investment Bank provides \u20ac200 million to finance EAM\u2019s electricity grid expansion",
@@ -51,13 +51,6 @@
       "link": "https://www.eib.org/en/press/all/2026-504-european-investment-bank-provides-eur200-million-to-finance-eam-s-electricity-grid-expansion",
       "published_at": "2026-12-14T23:00:00Z",
       "display_date": "14 December 2026"
-    },
-    {
-      "headline": "RENEWFM: 8 solar projects selected for \u20ac38.2 million in Finland and Bulgaria",
-      "source": "DG Energy",
-      "link": "https://cinea.ec.europa.eu/news-events/news/renewfm-eight-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en",
-      "published_at": "2026-12-10T23:00:00Z",
-      "display_date": "10 December 2026"
     },
     {
       "headline": "Codes GC0188 Code Administrator Consultation 3 December 2026 to 11 January 2027 12am to 11:59pm Due to the upcoming introduction of the Centralised Strategic Network Plan (CSNP), several terms in the Grid Code need to be removed as\u2026 Consultations",
@@ -72,6 +65,13 @@
       "link": "https://www.neso.energy/calendar/net-transfer-capacity-review-industry-webinar-call-interest",
       "published_at": "2026-12-03T00:00:00Z",
       "display_date": "03 December 2026"
+    },
+    {
+      "headline": "Energy reforms to cut bills and put power back in people's hands",
+      "source": "DESNZ",
+      "link": "https://www.gov.uk/government/news/energy-reforms-to-cut-bills-and-put-power-back-in-peoples-hands",
+      "published_at": null,
+      "display_date": null
     }
   ]
 }
