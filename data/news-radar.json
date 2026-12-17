@@ -1,33 +1,33 @@
 {
-  "last_updated": "2026-12-17 06:13 UTC",
+  "last_updated": "2026-12-17 17:58 UTC",
   "r_and_d": [
     {
       "headline": "Energy Innovation Driving research and development to shape the future of energy systems and technologies.",
       "source": "Hydrogen Program",
       "link": "https://www.energy.gov/topics/energy-innovation",
-      "published_at": "2026-12-16T00:00:00Z",
-      "display_date": "16 December 2026"
+      "published_at": "2026-12-17T00:00:00Z",
+      "display_date": "17 December 2026"
     },
     {
       "headline": "Nuclear Energy Advancing nuclear technologies to support energy, security, and innovation goals.",
       "source": "Hydrogen Program",
       "link": "https://www.energy.gov/topics/nuclear-energy",
-      "published_at": "2026-12-16T00:00:00Z",
+      "published_at": "2026-12-17T00:00:00Z",
+      "display_date": "17 December 2026"
+    },
+    {
+      "headline": "EU-funded project Beyond EPICA wins the Into Change Award 2026 for reaching at least 1.2 million years of climate history",
+      "source": "EU Research & Innovation",
+      "link": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/eu-funded-project-beyond-epica-wins-change-award-2026-reaching-least-12-million-years-climate-2026-12-17_en",
+      "published_at": "2026-12-16T23:00:00Z",
       "display_date": "16 December 2026"
     },
     {
-      "headline": "New scheme for Korean researchers to join European Research Council teams",
+      "headline": "New cross-border exchanges will support clean energy innovation policy across Europe",
       "source": "EU Research & Innovation",
-      "link": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/new-scheme-korean-researchers-join-european-research-council-teams-2026-12-15_en",
-      "published_at": "2026-12-14T23:00:00Z",
-      "display_date": "14 December 2026"
-    },
-    {
-      "headline": "A new collaboration putting equity at the heart of Open Science",
-      "source": "EU Research & Innovation",
-      "link": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/new-collaboration-putting-equity-heart-open-science-2026-12-15_en",
-      "published_at": "2026-12-14T23:00:00Z",
-      "display_date": "14 December 2026"
+      "link": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/new-cross-border-exchanges-will-support-clean-energy-innovation-policy-across-europe-2026-12-17_en",
+      "published_at": "2026-12-16T23:00:00Z",
+      "display_date": "16 December 2026"
     },
     {
       "headline": "Fundamental Research",
@@ -39,18 +39,25 @@
   ],
   "policy": [
     {
-      "headline": "Commission publishes new study on cybersecurity of the gas, oil and hydrogen sectors",
-      "source": "DG Energy",
-      "link": "https://energy.ec.europa.eu/news/commission-publishes-new-study-cybersecurity-gas-oil-and-hydrogen-sectors-2026-12-16_en",
-      "published_at": "2026-12-15T23:00:00Z",
-      "display_date": "15 December 2026"
+      "headline": "Electricity grid connection delays inquiry: terms of reference",
+      "source": "Ofgem",
+      "link": "https://www.ofgem.gov.uk/transparency-document/electricity-grid-connection-delays-inquiry-terms-reference",
+      "published_at": "2026-12-17T12:00:00Z",
+      "display_date": "17 December 2026"
     },
     {
-      "headline": "December infringements package: key decisions on energy",
+      "headline": "Modernisation Fund disburses \u20ac2.7 billion to 10 EU Member States for clean energy investments",
       "source": "DG Energy",
-      "link": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
-      "published_at": "2026-12-15T23:00:00Z",
-      "display_date": "15 December 2026"
+      "link": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2862",
+      "published_at": "2026-12-16T23:00:00Z",
+      "display_date": "16 December 2026"
+    },
+    {
+      "headline": "Sustainability certification for renewables: Commission launches call for feedback on revision of rules",
+      "source": "DG Energy",
+      "link": "https://energy.ec.europa.eu/news/sustainability-certification-renewables-commission-launches-call-feedback-revision-rules-2026-12-17_en",
+      "published_at": "2026-12-16T23:00:00Z",
+      "display_date": "16 December 2026"
     },
     {
       "headline": "Codes GC0188 Code Administrator Consultation 3 December 2026 to 11 January 2027 12am to 11:59pm Due to the upcoming introduction of the Centralised Strategic Network Plan (CSNP), several terms in the Grid Code need to be removed as\u2026 Consultations",
@@ -65,13 +72,6 @@
       "link": "https://www.neso.energy/calendar/grid-code-review-panel-meeting-17-december-2026",
       "published_at": "2026-12-03T00:00:00Z",
       "display_date": "03 December 2026"
-    },
-    {
-      "headline": "Energy reforms to cut bills and put power back in people's hands",
-      "source": "DESNZ",
-      "link": "https://www.gov.uk/government/news/energy-reforms-to-cut-bills-and-put-power-back-in-peoples-hands",
-      "published_at": null,
-      "display_date": null
     }
   ]
 }
