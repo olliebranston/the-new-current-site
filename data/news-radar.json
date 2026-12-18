@@ -1,31 +1,31 @@
 {
-  "last_updated": "2026-12-18 05:39 UTC",
+  "last_updated": "2026-12-18 17:46 UTC",
   "r_and_d": [
     {
       "headline": "Energy Innovation Driving research and development to shape the future of energy systems and technologies.",
       "source": "Hydrogen Program",
       "link": "https://www.energy.gov/topics/energy-innovation",
-      "published_at": "2026-12-17T00:00:00Z",
-      "display_date": "17 December 2026"
+      "published_at": "2026-12-18T00:00:00Z",
+      "display_date": "18 December 2026"
     },
     {
       "headline": "Nuclear Energy Advancing nuclear technologies to support energy, security, and innovation goals.",
       "source": "Hydrogen Program",
       "link": "https://www.energy.gov/topics/nuclear-energy",
-      "published_at": "2026-12-17T00:00:00Z",
+      "published_at": "2026-12-18T00:00:00Z",
+      "display_date": "18 December 2026"
+    },
+    {
+      "headline": "8th Eastern Partnership Informal Working Group Meeting on Research and Innovation meeting in Slovenia",
+      "source": "EU Research & Innovation",
+      "link": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/8th-eastern-partnership-informal-working-group-meeting-research-and-innovation-meeting-slovenia-2026-12-18_en",
+      "published_at": "2026-12-17T23:00:00Z",
       "display_date": "17 December 2026"
     },
     {
       "headline": "Portugal sets out to strengthen its Research and Technology Infrastructures",
       "source": "EU Research & Innovation",
       "link": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/portugal-sets-out-strengthen-its-research-and-technology-infrastructures-2026-12-17_en",
-      "published_at": "2026-12-16T23:00:00Z",
-      "display_date": "16 December 2026"
-    },
-    {
-      "headline": "EU-funded project Beyond EPICA wins the Into Change Award 2026 for reaching at least 1.2 million years of climate history",
-      "source": "EU Research & Innovation",
-      "link": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/eu-funded-project-beyond-epica-wins-change-award-2026-reaching-least-12-million-years-climate-2026-12-17_en",
       "published_at": "2026-12-16T23:00:00Z",
       "display_date": "16 December 2026"
     },
@@ -39,16 +39,23 @@
   ],
   "policy": [
     {
-      "headline": "Sustainability certification for renewables: Commission launches call for feedback on revision of rules",
-      "source": "DG Energy",
-      "link": "https://energy.ec.europa.eu/news/sustainability-certification-renewables-commission-launches-call-feedback-revision-rules-2026-12-17_en",
-      "published_at": "2026-12-16T23:00:00Z",
-      "display_date": "16 December 2026"
+      "headline": "Ofgem launches study into electricity generation profits and prices",
+      "source": "Ofgem",
+      "link": "https://www.ofgem.gov.uk/news/ofgem-launches-study-electricity-generation-profits-and-prices",
+      "published_at": "2026-12-18T12:00:00Z",
+      "display_date": "18 December 2026"
     },
     {
       "headline": "Modernisation Fund disburses \u20ac2.7 billion to 10 EU Member States for clean energy investments",
       "source": "DG Energy",
       "link": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2862",
+      "published_at": "2026-12-16T23:00:00Z",
+      "display_date": "16 December 2026"
+    },
+    {
+      "headline": "Sustainability certification for renewables: Commission launches call for feedback on revision of rules",
+      "source": "DG Energy",
+      "link": "https://energy.ec.europa.eu/news/sustainability-certification-renewables-commission-launches-call-feedback-revision-rules-2026-12-17_en",
       "published_at": "2026-12-16T23:00:00Z",
       "display_date": "16 December 2026"
     },
@@ -65,13 +72,6 @@
       "link": "https://www.neso.energy/calendar/gc0186-proposed-grid-code-changes-post-electricity-system-restoration-standard-esrs-workgroup-8",
       "published_at": "2026-12-03T00:00:00Z",
       "display_date": "03 December 2026"
-    },
-    {
-      "headline": "Energy reforms to cut bills and put power back in people's hands",
-      "source": "DESNZ",
-      "link": "https://www.gov.uk/government/news/energy-reforms-to-cut-bills-and-put-power-back-in-peoples-hands",
-      "published_at": null,
-      "display_date": null
     }
   ]
 }
