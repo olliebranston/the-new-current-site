@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 06:52 UTC",
+  "last_updated": "2026-12-22 19:29 UTC",
   "r_and_d": [
     {
       "headline": "Energy Innovation Driving research and development to shape the future of energy systems and technologies.",
@@ -39,6 +39,27 @@
   ],
   "policy": [
     {
+      "headline": "ELECTRICITY",
+      "source": "ACER",
+      "link": "https://acer.europa.eu#",
+      "published_at": "2026-12-24T00:00:00Z",
+      "display_date": "24 December 2026"
+    },
+    {
+      "headline": "About Electricity",
+      "source": "ACER",
+      "link": "https://acer.europa.eu/electricity/about-electricity",
+      "published_at": "2026-12-24T00:00:00Z",
+      "display_date": "24 December 2026"
+    },
+    {
+      "headline": "Hydrogen delegated regulations: Commission launches call for feedback on revised rules",
+      "source": "DG Energy",
+      "link": "https://energy.ec.europa.eu/news/hydrogen-delegated-regulations-commission-launches-call-feedback-revised-rules-2026-12-22_en",
+      "published_at": "2026-12-21T23:00:00Z",
+      "display_date": "21 December 2026"
+    },
+    {
       "headline": "Eurostat: 26.6% of the EU\u2019s used energy in 2025 from renewables",
       "source": "DG Energy",
       "link": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261221-1",
@@ -46,32 +67,11 @@
       "display_date": "20 December 2026"
     },
     {
-      "headline": "Modernisation Fund disburses \u20ac2.7 billion to 10 EU Member States for clean energy investments",
-      "source": "DG Energy",
-      "link": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2862",
-      "published_at": "2026-12-16T23:00:00Z",
-      "display_date": "16 December 2026"
-    },
-    {
       "headline": "Codes GC0188 Code Administrator Consultation 3 December 2026 to 11 January 2027 12am to 11:59pm Due to the upcoming introduction of the Centralised Strategic Network Plan (CSNP), several terms in the Grid Code need to be removed as\u2026 Consultations",
       "source": "NESO",
       "link": "https://www.neso.energy/calendar/gc0188-code-administrator-consultation",
       "published_at": "2026-12-03T00:00:00Z",
       "display_date": "03 December 2026"
-    },
-    {
-      "headline": "Codes GC0186: Proposed Grid Code Changes - Post\u2026 8 January 2027 10am to 1pm GC0186 - Workgroup 8 Meetings",
-      "source": "NESO",
-      "link": "https://www.neso.energy/calendar/gc0186-proposed-grid-code-changes-post-electricity-system-restoration-standard-esrs-workgroup-8",
-      "published_at": "2026-12-03T00:00:00Z",
-      "display_date": "03 December 2026"
-    },
-    {
-      "headline": "Energy reforms to cut bills and put power back in people's hands",
-      "source": "DESNZ",
-      "link": "https://www.gov.uk/government/news/energy-reforms-to-cut-bills-and-put-power-back-in-peoples-hands",
-      "published_at": null,
-      "display_date": null
     }
   ]
 }
