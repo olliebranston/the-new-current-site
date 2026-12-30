@@ -1,19 +1,19 @@
 {
-  "last_updated": "2026-12-29 20:12 UTC",
+  "last_updated": "2026-12-30 06:54 UTC",
   "r_and_d": [
     {
       "headline": "Energy Innovation Driving research and development to shape the future of energy systems and technologies.",
       "source": "Hydrogen Program",
       "link": "https://www.energy.gov/topics/energy-innovation",
-      "published_at": "2026-12-23T00:00:00Z",
-      "display_date": "23 December 2026"
+      "published_at": "2026-12-29T00:00:00Z",
+      "display_date": "29 December 2026"
     },
     {
       "headline": "Nuclear Energy Advancing nuclear technologies to support energy, security, and innovation goals.",
       "source": "Hydrogen Program",
       "link": "https://www.energy.gov/topics/nuclear-energy",
-      "published_at": "2026-12-23T00:00:00Z",
-      "display_date": "23 December 2026"
+      "published_at": "2026-12-29T00:00:00Z",
+      "display_date": "29 December 2026"
     },
     {
       "headline": "Fundamental Research",
@@ -38,13 +38,6 @@
     }
   ],
   "policy": [
-    {
-      "headline": "Ofgem-accredited energy price comparison websites",
-      "source": "Ofgem",
-      "link": "https://www.ofgem.gov.uk/transparency-document/ofgem-accredited-energy-price-comparison-websites",
-      "published_at": "2026-12-29T12:00:00Z",
-      "display_date": "29 December 2026"
-    },
     {
       "headline": "ELECTRICITY",
       "source": "ACER",
@@ -72,6 +65,13 @@
       "link": "https://energy.ec.europa.eu/news/hydrogen-delegated-regulations-commission-launches-call-feedback-revised-rules-2026-12-22_en",
       "published_at": "2026-12-21T23:00:00Z",
       "display_date": "21 December 2026"
+    },
+    {
+      "headline": "Codes GC0188 Code Administrator Consultation 3 December 2026 to 11 January 2027 12am to 11:59pm Due to the upcoming introduction of the Centralised Strategic Network Plan (CSNP), several terms in the Grid Code need to be removed as\u2026 Consultations",
+      "source": "NESO",
+      "link": "https://www.neso.energy/calendar/gc0188-code-administrator-consultation",
+      "published_at": "2026-12-03T00:00:00Z",
+      "display_date": "03 December 2026"
     }
   ]
 }
