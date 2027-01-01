@@ -1,81 +1,60 @@
 {
-  "last_updated": "2027-01-01 09:50 UTC",
+  "last_updated": "2027-01-01 18:15 UTC",
   "power_price": {
-    "value": 129.69,
+    "value": 150.48,
     "unit": "GBP/MWh",
-    "display": "130 GBP/MWh"
+    "display": "150 GBP/MWh"
   },
   "carbon_intensity": {
-    "value": 133,
+    "value": 132,
     "unit": "gCO2/kWh",
-    "display": "133 gCO2/kWh (actual)"
+    "display": "132 gCO2/kWh (actual)"
   },
   "demand": {
-    "value": 24898,
+    "value": 35879,
     "unit": "MW",
-    "display": "24,898 MW"
+    "display": "35,879 MW"
   },
   "generation": {
-    "value": 27947,
+    "value": 39525,
     "unit": "MW",
-    "display": "27,947 MW"
+    "display": "39,525 MW"
   },
   "generation_mix": {
-    "low_carbon_percentage": 52,
+    "low_carbon_percentage": 61,
     "segments": [
       {
         "key": "biomass",
         "label": "Biomass",
-        "percentage": 8.8,
+        "percentage": 8.2,
         "color": "#8b5cf6",
         "is_low_carbon": true
       },
       {
         "key": "imports",
         "label": "Imports",
-        "percentage": 23.9,
+        "percentage": 11.9,
         "color": "#ec4899",
         "is_low_carbon": false
       },
       {
         "key": "gas",
         "label": "Gas",
-        "percentage": 23.4,
+        "percentage": 27.6,
         "color": "#f97316",
         "is_low_carbon": false
       },
       {
         "key": "nuclear",
         "label": "Nuclear",
-        "percentage": 15.7,
+        "percentage": 14.2,
         "color": "#16a34a",
-        "is_low_carbon": true
-      },
-      {
-        "key": "other",
-        "label": "Other",
-        "percentage": 0.8,
-        "color": "#94a3b8",
-        "is_low_carbon": false
-      },
-      {
-        "key": "hydro",
-        "label": "Hydro",
-        "percentage": 3.2,
-        "color": "#0ea5e9",
-        "is_low_carbon": true
-      },
-      {
-        "key": "solar",
-        "label": "Solar",
-        "percentage": 1.1,
-        "color": "#f5b700",
         "is_low_carbon": true
       },
       {
         "key": "wind",
         "label": "Wind",
-        "percentage": 23.1,
+        "percentage": 38.2,
         "color": "#2457ff",
         "is_low_carbon": true
       }
